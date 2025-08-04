@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex; 
+    align-items: center;
+    height: 100%;
+    justify-content: center;
+}
+
+.content {
+    width: 1040px;
+    height: 720px;
+    background-color: #E9E9E9;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.formCon{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.logo-container {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.hubicon {
+    width: 104px;
+    margin-right: 10px;
+}
+
+h1 {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-weight: 800;
+    font-size: 80px;
+    font-family: 'Poppins', sans-serif;
+}
+
+h1 span {
+    color: #D56B6B;
+}
+
+
+form {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+input {
+    padding: 15px;
+    border: 1px solid #757575;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button[type="submit"] {
+    background-color: #D56B6B;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    /* Adjust width to match the input fields */
+    margin-top: 10px;
+}
+
+button[type="submit"]:hover{
+    background-color: #cf4d4d;
+}
+
+a.forgot-password {
+    color: #272727;
+    text-decoration: none;
+    margin-left: auto;
+    /* Push the link to the right side */
+    opacity: 0.5;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 10px;
+
+}
+
+a.register {
+    color: #D56B6B;
+    text-decoration: none;
+}
+
+a.register:hover{
+    color: #cf4d4d;
+}
+
+p {
+    margin-top: 40px;
+    font-family: 'Poppins', sans-serif;
+}
+
+p a {
+    display: inline;
+    margin-left: 5px;
+}
+
+.form-footer {
+    margin-top: 20px;
+    /* Adding margin at the top */
+}
+
+.form-footer button {
+    width: 100%;
+    padding: 15px 30px;
+    background-color: #D56B6B;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}

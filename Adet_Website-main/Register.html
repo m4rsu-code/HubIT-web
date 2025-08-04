@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="CSS/register.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">   
+    <script type="module" src="JS/Register.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="back">
+            <a href="Login.html">
+                <img src="./images/backBtn.png" alt="Back">
+            </a>
+        </div>        
+        <div class="content">
+            <div class="formCon">
+                <form>
+                    <div class="logo-container">
+                        <img src="images/image0.png" alt="" class="hubicon">
+                        <h1>Hub<span>IT</span></h1>
+                    </div>
+
+                    <input type="text" id="username" name="username" required placeholder="Username">
+                    <input type="email" id="email" name="email" required placeholder="Email Address">
+                    <input type="password" id="password" name="password" required placeholder="Password">
+                    <input type="password" id="confirmPassword" name="confirm-password" required placeholder="Confirm Password">
+                    <a class="Info">Info</a>
+                    <select id="gender" name="gender" required>
+                        <option value="" disabled selected>Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <input type="text" id="cweight" name="Current Weight" required placeholder="Current Weight (kg)">
+                    <input type="text" id="tweight" name="Target Weight" required placeholder="Target Weight (kg)">
+                    <input type="text" id="height" name="Height" required placeholder="Height (cm)">
+                    <button type="submit" id="regBtn">REGISTER</button>
+                    <div id="errorMessage"></div>
+                </form>
+            </div>
+        </div> 
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+</body>
+
+</html>
